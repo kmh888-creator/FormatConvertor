@@ -1,0 +1,27 @@
+# Built applications
+*.apk
+*.aab
+*.ipa
+*.app
+
+# Gradle / Android Studio
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Xcode / SwiftPM
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+Packages/
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
